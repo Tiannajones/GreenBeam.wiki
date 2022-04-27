@@ -34,4 +34,9 @@ Database table that keeps track of the sustainability rating of each restaurant
 * sus_rating: the final sustainability rating, defaults to 'NR'
 
 ### RestaurantQuerySet
-
+This is the Manager of YelpRestaurant, it creates queries of the YelpRestaurant table that are then displayed in views.py
+#### Queries:
+* locations_near_x_within_y_km: updates distance in YelpRestaurant model for each restaurant by using the Haversine Equation, orders restaurants by distance.
+* get_restaurant: 
+* general_search: 
+* category_restaurants: 
