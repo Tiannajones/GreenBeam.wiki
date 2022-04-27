@@ -10,8 +10,8 @@
 In ReactJS, Axios is a library that serves to create HTTP requests that are present externally. Axios is used to send asynchronous HTTP requests to REST endpoints. This library is used for the backend to communicate to the frontend. We used Axios to connect to the backend, once the user creates an account they are associated with an Access Toek and a Refresh Token. 
 
 
-
-
+## Home 
+Within the homepage, we implemented a temporary array filled with restaurant information to create the restaurant cards that appear on the home screen. We currently have hardcoded the restaurant information but would like to eventually connect to a database that sends in the information directly. 
 
 
 
