@@ -13,6 +13,13 @@ In ReactJS, Axios is a library that serves to create HTTP requests that are pres
 ## Home 
 Within the homepage, we implemented a temporary array filled with restaurant information to create the restaurant cards that appear on the home screen. We currently have hardcoded the restaurant information but would like to eventually connect to a database that sends in the information directly. 
 
+## LoginScreen
+
+
+
+
+
+
 
 
 
