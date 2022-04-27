@@ -7,7 +7,7 @@
 ## Models (Database Tables and Queries)
 ### YelpRestaurant
 Database table that stores information about each restaurant
-Fields in table:
+#### Fields in table:
 * business_id (primary key): uniquely identifies each restaurant, retrieved from Yelp
 * name: name of the restaurant, retrieved from Yelp
 * yelp_rating: yelp rating of restaurant, retrieved from Yelp
