@@ -37,6 +37,6 @@ Database table that keeps track of the sustainability rating of each restaurant
 This is the Manager of YelpRestaurant, it creates queries of the YelpRestaurant table that are then displayed in views.py
 #### Queries:
 * locations_near_x_within_y_km: updates distance in YelpRestaurant model for each restaurant by using the Haversine Equation, orders restaurants by distance.
-* get_restaurant: 
-* general_search: 
-* category_restaurants: 
+* get_restaurant: gets all the information stored in YelpRestaurant for a specific restaurant by searching with business_id
+* general_search: filters all restaurants based on if the user's search containing name or categories_alias or categories_title
+* category_restaurants: filters all restaurants based on the user's search containing categories_alias or categories_title
