@@ -24,6 +24,14 @@ Database table that stores information about each restaurant
 * distance: initially set to 0.00
 * categories_alias: category names but with '_' and shortened notation, retrieved from Yelp
 * categories_title: full category names, retrieved from Yelp
-* objects: sets RestaurantQuerySet as manager, a manager is the interface through which database query operations are provided to Django models
+* objects: sets RestaurantQuerySet as manager, Manager is the interface through which database query operations are provided to Django models
 
+### SustainabilityRating
+Database table that keeps track of the sustainability rating of each restaurant
+#### Fields in table:
+* business_id (primary key): uniquely identifies each restaurant, needs to become OnetoOneField that is connected to YelpRestaurant model
+* all_question_results: a string of 76 digits, each digit represents a question response (1 = Yes, 0 = No, 2 = No Response), all are defaulted to 2
+* sus_rating: the final sustainability rating, defaults to 'NR'
+
+### RestaurantQuerySet
 
