@@ -68,6 +68,8 @@ We used two views that only handled GET requests
 ## URLS
 Contains all the URLs that display the Views and ViewSets defined above. These are the endpoints that clients can reach to access data from the backend
 
+Also contains endpoints for retrieving an access and refresh token. The client must provide a username and password that is acceptable in order to retrieve the tokens. There is also another endpoint that provides the client with another access token if the refresh token is still valid
+
 ## yelp.py
 Makes a call to the Yelp API and retrieves all information about however many restaurants are requested. There is a function called <code>restaurants_in_radius(latitude,longitude,radius,amount,offset)</code> that recursively calls itself until all information requested is gathered.
 
