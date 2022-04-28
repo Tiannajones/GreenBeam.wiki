@@ -9,4 +9,5 @@ In the refreshAuthLogic function also change the URL to include the appropriate 
 
 # Running Frontend Server
 <code>yarn install</code>
+
 <code>expo start</code>
