@@ -74,4 +74,9 @@ Makes a call to the Yelp API and retrieves all information about however many re
 ## daily.py
 The <code>populateData()</code> function uses the function in yelp.py to populate our database with the obtained from Yelp. It adds the Yelp data to our YelpRestaurant table and our YelpCategories table. It also adds each restaurant to our SustainabilityRatingModel. The <code>populateData()</code> function is supposed to be called at the beginning of the day to populate the database for users to access while the <code>deleteData()</code> function is supposed to be called at the end of the day due to the restrictions that Yelp sets on us.
 
+# Users (Django App)
+Contains the custom user model and has the capability to create a superuser and a normal user. This app also contains one URL that allows the client to register by providing a first name, user name, and password. This is essential for being able to give out access and refresh tokens to users.
+
+# Project (Django Project)
+Contains the settings.py file which holds all the settings of the project. It also has the root urls.py file which then directs to the other urls.py files. 
 
