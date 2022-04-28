@@ -7,3 +7,6 @@ In the AxiosContext.js file you must change the baseURL for both the authAxios a
 
 In the refreshAuthLogic function also change the URL to include the appropriate baseURL for your backend server
 
+# Running Frontend Server
+<code>yarn install</code>
+<code>expo start</code>
